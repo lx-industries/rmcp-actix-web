@@ -1,3 +1,14 @@
+## [0.13.6](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.5...v0.13.6) (2026-11-30)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency gitlab-org/cli to v1.132.0 ([7715e7b](https://gitlab.com/lx-industries/rmcp-actix-web/commit/7715e7bcf7d3f5da943d53b50f00287b7aef7bc6))
+* **deps:** update dependency gitlab-org/cli to v1.133.0 ([6a3edf8](https://gitlab.com/lx-industries/rmcp-actix-web/commit/6a3edf806c2aa6008542061f9e6216cd86617227))
+* **deps:** update docker docker tag to v29.10.1 ([f64dc36](https://gitlab.com/lx-industries/rmcp-actix-web/commit/f64dc368e25bf9afcbde02bd5c960ee0fdb660ce))
+* **deps:** update docker:29.10.1-dind docker digest to fbbc96e ([bbebae2](https://gitlab.com/lx-industries/rmcp-actix-web/commit/bbebae20f83450c440d0943e9e05e72dec6817de))
+* **deps:** update node.js to 49f7ada ([ad791eb](https://gitlab.com/lx-industries/rmcp-actix-web/commit/ad791ebfa0fb45d15e8f4ae2039078998c06be4d))
+* **deps:** update rust crate anyhow to v1.0.105 ([2f1296c](https://gitlab.com/lx-industries/rmcp-actix-web/commit/2f1296cee2bfd3d2be1329ae693534a8aee8c165))
+
 ## [0.13.5](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.4...v0.13.5) (2026-11-23)
 
 ### Miscellaneous Chores
