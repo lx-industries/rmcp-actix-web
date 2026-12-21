@@ -1,3 +1,22 @@
+## [0.13.7](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.6...v0.13.7) (2026-12-21)
+
+### Miscellaneous Chores
+
+* **deps:** update commitlint monorepo to v21.3.0 ([ce7e577](https://gitlab.com/lx-industries/rmcp-actix-web/commit/ce7e5773e761530a9ec1967ecfe4959c28b44138))
+* **deps:** update dependency gitlab-org/cli to v1.140.0 ([60a9147](https://gitlab.com/lx-industries/rmcp-actix-web/commit/60a9147b7caa636bfcd34e37f13fe4f49310d766))
+* **deps:** update docker docker tag to v29.10.2 ([274d171](https://gitlab.com/lx-industries/rmcp-actix-web/commit/274d171e544449a05ce3082b46ade4e0bb877fff))
+* **deps:** update docker:29.10.1-dind docker digest to 637dfe0 ([daaf4dc](https://gitlab.com/lx-industries/rmcp-actix-web/commit/daaf4dc4f19778ace53c65493e267f17411f7424))
+* **deps:** update node.js to 94e2ee3 ([b451ef4](https://gitlab.com/lx-industries/rmcp-actix-web/commit/b451ef476535c685f1673e8408a9d4065a37b6db))
+* **deps:** update node.js to v24.24.0 ([5a2e1ca](https://gitlab.com/lx-industries/rmcp-actix-web/commit/5a2e1ca6ce063f7b86de22e14d7034947f74e4a9))
+* **deps:** update rust crate actix-web to v4.24.2 ([a398021](https://gitlab.com/lx-industries/rmcp-actix-web/commit/a3980216acbb1805d60c1a07cf544e8e42c20450))
+* **deps:** update rust crate bon to v3.11.0 ([7d80ee7](https://gitlab.com/lx-industries/rmcp-actix-web/commit/7d80ee7cfb8ba34de3cf683816a0214590833a9a))
+* **deps:** update rust crate chrono to v0.4.46 ([1a9951c](https://gitlab.com/lx-industries/rmcp-actix-web/commit/1a9951cd0a4614ed81c1d770cf9d36ce52e70246))
+* **deps:** update rust crate http to v1.6.0 ([026e596](https://gitlab.com/lx-industries/rmcp-actix-web/commit/026e596a80a0975b3933f9dee336f844d0052f8f))
+* **deps:** update rust crate serde to v1.0.230 ([a22f0e2](https://gitlab.com/lx-industries/rmcp-actix-web/commit/a22f0e2be562446d647899518a00cd9c8b3f2979))
+* **deps:** update rust crate serde_json to v1.0.157 ([aa58adf](https://gitlab.com/lx-industries/rmcp-actix-web/commit/aa58adf16d4dddfeda7a62d84e21b8013b3c532a))
+* **deps:** update rust crate tokio to v1.54.2 ([b9d28c7](https://gitlab.com/lx-industries/rmcp-actix-web/commit/b9d28c71f23ab17d4c7dfd75937016b2932a5a81))
+* **deps:** update rust crate tokio to v1.55.0 ([07bcfdd](https://gitlab.com/lx-industries/rmcp-actix-web/commit/07bcfdd6bddc033494f5a4471882162f1aefc625))
+
 ## [0.13.6](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.5...v0.13.6) (2026-11-30)
 
 ### Miscellaneous Chores
