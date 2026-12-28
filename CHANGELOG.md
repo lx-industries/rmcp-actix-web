@@ -1,3 +1,10 @@
+## [0.13.8](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.7...v0.13.8) (2026-12-28)
+
+### Miscellaneous Chores
+
+* **deps:** update dependency gitlab-org/cli to v1.141.0 ([81c9359](https://gitlab.com/lx-industries/rmcp-actix-web/commit/81c9359a7d36cc00eef19d8855edc67b0d5db820))
+* **deps:** update rust crate actix-web to v4.25.0 ([b676781](https://gitlab.com/lx-industries/rmcp-actix-web/commit/b6767818198fd04b74c07077e8ad4bf729945b49))
+
 ## [0.13.7](https://gitlab.com/lx-industries/rmcp-actix-web/compare/v0.13.6...v0.13.7) (2026-12-21)
 
 ### Miscellaneous Chores
